@@ -273,6 +273,83 @@ main {
     padding-bottom: 30px;
 }
 
+/* Konsertit-sivun tyylit */
+.konsertit {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.konsertit-teksti {
+    flex: 4;
+    min-width: 0;
+    line-height: 1.8;
+}
+
+.konsertit-teksti table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.konsertit-teksti th, .konsertit-teksti td {
+    border: 1px solid #C4873B;
+    padding: 10px;
+    text-align: left;
+}
+
+.konsertit-teksti th {
+    background-color: #72263A;
+    color: #F5F0E6;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.konsertit-teksti td {
+    background-color: #FAF8F3;
+    color: #292522;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    font-size: 16px;
+}
+
+.konsertit-teksti th:nth-child(1),
+.konsertit-teksti td:nth-child(1) {
+    width: 12%;
+}
+
+.konsertit-teksti th:nth-child(2),
+.konsertit-teksti td:nth-child(2) {
+    width: 58%;
+}
+
+.konsertit-teksti th:nth-child(3),
+.konsertit-teksti td:nth-child(3) {
+    width: 30%;
+}  
+
+.konsertit-teksti h2, .konsertit-teksti h3 {
+    color: #72263A;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.konsertit-teksti p {
+    color: #292522;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: justify;
+    line-height: 1.8;
+    hyphens: auto;
+}
+
+
 /* Yhteystiedot-sivun tyylit */
 .yhteystiedot {
     display: flex;
