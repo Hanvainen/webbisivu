@@ -117,6 +117,7 @@ main {
 .aikajana {
     flex: 2;
     min-width: 0;
+    order: 2;
 }
 .aikajana h2 {
     color: #72263A;
@@ -130,6 +131,7 @@ main {
     flex: 4;
     min-width: 0;
     line-height: 1.8;
+    order: 1;
 }
 
 .biografia-teksti h2 {
@@ -168,7 +170,7 @@ main {
 }
 
 .aikajana-kortti h3 {
-    font-size: 18px;
+    font-size: 20px;
     color: #C4873B;
 }
 
@@ -182,7 +184,7 @@ main {
 /* Gallerian tyylit */
 .galleria-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
     max-width: 500px;
     margin: 0 auto;
@@ -223,7 +225,7 @@ main {
 .galleria-kuva img {
     display: block;
     width: 100%;
-    height: 100%;
+    height: 280px;
     object-fit: cover;
     max-width: 100%;
     border: 2px solid #C4873B;
@@ -231,24 +233,10 @@ main {
 }
 
 /*Gallerian kuvakoot mobiilissa*/
-.pieni{
-    grid-column: span 1;
-    height: 220px;
-}
-
-.suuri{
-    grid-column: span 2;
-    height: 250px;
-}
-
-.levea{
-    grid-column: span 2;
-    height: 250px;
-}
-
-.ala{
-    grid-column: span 1;
-    height: 180px;
+.pieni .suuri .levea .ala{
+    grid-column: 1 / -1;
+    width: 100%;
+    height: auto;
 }
 
 /*Gallerian muut kuva-asetukset*/
@@ -258,6 +246,7 @@ main {
 
 .galleria-kuva figcaption {
     position: static;
+    display: block;
     width: 100%;
     padding: 10px;
     background-color: #541b2be6;
@@ -267,6 +256,8 @@ main {
     font-weight: 300;
     font-size: 13px;
     opacity: 1;
+    visibility: visible;
+    transition: none;
 }
 
 /*Gallerian videoasetukset*/
@@ -341,7 +332,9 @@ main {
     border: 1px solid #C4873B;
     padding: 6px;
     text-align: left;
-    overflow-wrap: break-word;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
 }
 
 .konsertit-teksti th {
@@ -361,17 +354,18 @@ main {
 
 .konsertit-teksti th:nth-child(1),
 .konsertit-teksti td:nth-child(1) {
-    width: 20%;
+    width: 27%;
+    white-space: nowrap;
 }
 
 .konsertit-teksti th:nth-child(2),
 .konsertit-teksti td:nth-child(2) {
-    width: 45%;
+    width: 43%;
 }
 
 .konsertit-teksti th:nth-child(3),
 .konsertit-teksti td:nth-child(3) {
-    width: 35%;
+    width: 30%;
 }  
 
 .konsertit-teksti h2, .konsertit-teksti h3 {
@@ -495,6 +489,14 @@ footer {
         gap: 25px;
     }
 
+    .biografia-teksti {
+        order: 0;
+    }
+
+    .aikajana {
+        order: 0;
+    }
+
     .aikajana-kortti {
         padding: 10px 25px 20px;
     }
@@ -511,6 +513,10 @@ footer {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 15px;
         max-width: 1000px;
+    }
+
+    .galleria-kuva img {
+    height: 100%;
     }
 
     .pieni {
@@ -633,6 +639,14 @@ footer {
     }
 
     .biografia-teksti {
+        order: 0;
+    }
+
+    .aikajana {
+        order: 0;
+    }
+
+    .biografia-teksti {
         line-height: 1.8;
     }
 
@@ -653,6 +667,10 @@ footer {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 15px;
         max-width: 1000px;
+    }
+
+    .galleria-kuva img {
+    height: 100%;
     }
 
     .pieni {
