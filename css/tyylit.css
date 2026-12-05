@@ -1,35 +1,44 @@
+/* Kaikkia näyttökokoja koskevat tyylit */
 * {
      box-sizing: border-box;
 }
+
+img {
+    max-width: 100%;
+}
+
+video {
+    max-width: 100%;
+}
+
 body {
     margin: 0;
     background-color: #f5f0e6;
     color: #292522;
     font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
     font-weight: 500;
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.7;
-
 }
 
 /*Yleiset tekstityylit*/
 h1 {
     font-family: 'Great Vibes', cursive;
     color: #ebdabb;
-    font-size: 50px;
+    font-size: 40px;
 }
 .header {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-style: italic;
     font-weight: 500;
     color: #ebdabb;
-    font-size: 25px;
+    font-size: 21px;
 }
 
 .footer {
     font-family: "Cormorant Garamond", Georgia, serif;
     color: #ebdabb;
-    font-size: 20px;
+    font-size: 18px;
     font-style: italic;
     font-weight: 500;
 }
@@ -38,7 +47,7 @@ h2, h3 {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 500;
     color: #72263A;
-    font-size: 30px;
+    font-size: 25px;
 }
 
 /* Linkit */
@@ -52,10 +61,10 @@ a:hover {
 }
 
 /*header-tyylit*/
-/*pohdi jatkossa, onko järkevämpää muuttaa header flexboxilla niin, että nimi ja navigaatio olisivat rinnakkain samalla rivillä ja muut teskstit nimen alla. */  
+  
 header {
     background-color: #72263af6;
-    padding: 20px;
+    padding: 15px;
     text-align: center;
 }
 
@@ -64,13 +73,14 @@ nav ul{
     list-style-type: none;
     padding: 0;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 10px 15px;
 }
 
 main {
-    padding: 100px;
+    padding: 60px;
     max-width: 1200px;
     margin: 0 auto;
 }
@@ -79,7 +89,7 @@ main {
 .etusivu {
     display: flex;
     justify-content: space-between;
-    gap: 40px;
+    gap: 25px;
 }   
 .esittely {
     flex: 1;
@@ -95,13 +105,13 @@ main {
     height: auto;
     object-fit: cover;
     border-radius: 8px;
+    max-width: 100%;
 }
 /*biografia-tyylit*/
 .biografia {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: column;
+    gap: 25px;
 }
 
 .aikajana {
@@ -150,7 +160,7 @@ main {
 
 .aikajana-kortti {
     background-color: #FAF8F3;
-    padding: 10px 30px 20px;
+    padding: 10px 20px 20px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
     box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
@@ -162,15 +172,12 @@ main {
     font-size: 20px;
     color: #C4873B;
 }
-/*Luo tähän myöhemmin biografian taulukko*/
-
-
 
 /* Gallerian tyylit */
 .galleria-grid {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
     max-width: 1000px;
     margin: 0 auto;
 }
@@ -180,7 +187,16 @@ main {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 500;
     margin-top: 0;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
     margin-bottom: 20px;
+}
+
+.galleria h3, p {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .galleria h2::after {
@@ -203,31 +219,33 @@ main {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
+    max-width: 100%;
     border: 2px solid #C4873B;
     border-radius: 5px;
 }
 
+/*Gallerian kuvakoot mobiilissa*/
 .pieni{
-    grid-column: span 2;
-    height: 500px;
+    grid-column: span 1;
+    height: 220px;
 }
 
 .suuri{
-    grid-column: span 4;
-    height: 500px;
+    grid-column: span 2;
+    height: 250px;
 }
 
 .levea{
-    grid-column: span 6;
-    height: 600px;
+    grid-column: span 2;
+    height: 250px;
 }
 
 .ala{
-    grid-column: span 2;
-    height: 300px;
+    grid-column: span 1;
+    height: 180px;
 }
 
+/*Gallerian muut kuva-asetukset*/
 .kuvapositio-alas{
     object-position: center 70%;
 }
@@ -238,42 +256,39 @@ main {
     left: 0;
     width: 100%;
     box-sizing: border-box;
-    padding: 15px;
-    background-color: rgba(84, 27, 43, 0.9);
+    padding: 10px;
+    background-color: #541b2be6;
     color: #F5F0E6;
     text-align: center;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 300;
     font-size: 13px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.galleria-kuva:hover figcaption {
     opacity: 1;
 }
 
+/*Gallerian videoasetukset*/
 .galleria-video {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
     max-width: 1000px;
     margin: 20px auto;
-    padding: 20px;
+    padding: 10px;
 }
 
 .galleria-video video {
     height: auto;
     width: 100%;
+    max-width: 100%;
     object-fit: cover;
     border-radius: 5px;
 }
 
 .video-video {
     flex: 1;
-    gap: 40px;
-    max-width: 1000px;
+    gap: 20px;
+    max-width: 100%;
     margin: 0 auto;
     border: 2px solid #C4873B;
     border-radius: 5px;
@@ -282,7 +297,7 @@ main {
     color: #F5F0E6;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 300;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .video-linkit {
@@ -294,17 +309,16 @@ main {
     color: #F5F0E6;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 300;
-    font-size: 20px;
+    font-size: 18px;
     padding: 10px;
-    padding-bottom: 30px;
+    padding-bottom: 25px;
 }
 
 /* Konsertit-sivun tyylit */
 .konsertit {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: column;
+    gap: 25px;
 }
 
 .konsertit-teksti {
@@ -322,15 +336,16 @@ main {
 
 .konsertit-teksti th, .konsertit-teksti td {
     border: 1px solid #C4873B;
-    padding: 10px;
+    padding: 6px;
     text-align: left;
+    overflow-wrap: break-word;
 }
 
 .konsertit-teksti th {
     background-color: #72263A;
     color: #F5F0E6;
     font-family: "Cormorant Garamond", Georgia, serif;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 500;
 }
 
@@ -338,22 +353,22 @@ main {
     background-color: #FAF8F3;
     color: #292522;
     font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-    font-size: 16px;
+    font-size: 14px;
 }
 
 .konsertit-teksti th:nth-child(1),
 .konsertit-teksti td:nth-child(1) {
-    width: 12%;
+    width: 20%;
 }
 
 .konsertit-teksti th:nth-child(2),
 .konsertit-teksti td:nth-child(2) {
-    width: 58%;
+    width: 45%;
 }
 
 .konsertit-teksti th:nth-child(3),
 .konsertit-teksti td:nth-child(3) {
-    width: 30%;
+    width: 35%;
 }  
 
 .konsertit-teksti h2, .konsertit-teksti h3 {
@@ -362,7 +377,7 @@ main {
     font-weight: 500;
     margin-top: 0;
     margin-bottom: 20px;
-    font-size: 30px;
+    font-size: 25px;
 }
 
 .konsertit-teksti h2::after {
@@ -376,7 +391,7 @@ main {
 
 .konsertit-teksti p {
     color: #292522;
-    font-size: 18px;
+    font-size: 16px;
     margin-top: 0;
     margin-bottom: 20px;
     text-align: justify;
@@ -388,12 +403,11 @@ main {
 /* Yhteystiedot-sivun tyylit */
 .yhteystiedot {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: column;
+    gap: 20px;
     max-width: 1000px;
     margin: 10px auto;
-    padding: 20px;
+    padding: 10px;
 }
 
 .yhteystiedot h2 {
@@ -408,7 +422,7 @@ main {
 .yhteystiedot-info {
     background-color: #FAF8F3;
     flex: 1;
-    padding: 10px 30px 30px;
+    padding: 10px 20px 25px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
     box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
@@ -417,13 +431,11 @@ main {
 .yhteystiedot-lomake {
     background-color: #FAF8F3;
     flex: 1;
-    padding: 10px 30px 30px;
+    padding: 10px 20px 25px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
     box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
 }
-
-/*luo tähän myöhemmin yhteystietolomake*/
 
 /*Footer-tyylit*/
 footer {
@@ -431,8 +443,295 @@ footer {
     color: #fff;
     text-align: center;
     padding: 2px;
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
+/*Tabletin (väh. 768px) asettelu*/
+@media (min-width: 768px) {
+    /*Yleiset*/
+    body {
+        font-size: 17px;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    h2, h3 {
+        font-size: 28px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    main {
+        padding: 40px;
+    }
+
+    /* Etusivu */
+    .etusivu {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    /* Biografia */
+    .biografia {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .aikajana-kortti {
+        padding: 10px 25px 20px;
+    }
+
+    /* Galleria */
+    .galleria-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .pieni {
+        grid-column: span 2;
+        height: 300px;
+    }
+
+    .suuri {
+        grid-column: span 4;
+        height: 350px;
+    }
+
+    .levea {
+        grid-column: span 6;
+        height: 400px;
+    }
+
+    .ala {
+        grid-column: span 2;
+        height: 250px;
+    }
+
+    .galleria-video {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .video-video,
+    .video-linkit {
+        font-size: 18px;
+    }
+
+    /* Konsertit */
+    .konsertit {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .konsertit-teksti th {
+        font-size: 18px;
+    }
+
+    .konsertit-teksti td {
+        font-size: 15px;
+    }
+
+    .konsertit-teksti th:nth-child(1),
+    .konsertit-teksti td:nth-child(1) {
+        width: 15%;
+    }
+
+    .konsertit-teksti th:nth-child(2),
+    .konsertit-teksti td:nth-child(2) {
+        width: 55%;
+    }
+
+    .konsertit-teksti th:nth-child(3),
+    .konsertit-teksti td:nth-child(3) {
+        width: 30%;
+    }
+
+    /* Yhteystiedot */
+    .yhteystiedot {
+        flex-direction: row;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .yhteystiedot-info,
+    .yhteystiedot-lomake {
+        padding: 10px 25px 30px;
+    }
+}
+
+/*Tietokoneen (väh. 1024px) asettelu*/
+@media (min-width: 1024px) {
+    /*Yleiset*/
+    body {
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    h2, h3 {
+        font-size: 30px;
+    }
+
+    header {
+        padding: 25px;
+    }
+
+    .header {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 25px;
+    }
+
+    main {
+        padding: 60px;
+    }
+
+/* Etusivu */
+    .etusivu {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    /* Biografia */
+    .biografia {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .biografia-teksti {
+        line-height: 1.8;
+    }
+
+    .aikajana-kortti {
+        padding: 10px 30px 20px;
+    }
+
+    /* Galleria */
+    .galleria-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .pieni {
+        grid-column: span 2;
+        height: 500px;
+    }
+
+    .suuri {
+        grid-column: span 4;
+        height: 500px;
+    }
+
+    .levea {
+        grid-column: span 6;
+        height: 600px;
+    }
+
+    .ala {
+        grid-column: span 2;
+        height: 300px;
+    }
+
+    /* Kuvatekstit */
+    .galleria-kuva figcaption {
+        padding: 15px;
+        font-size: 13px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .galleria-kuva:hover figcaption {
+        opacity: 1;
+    }
+
+    /* Gallerian video */
+    .galleria-video {
+        gap: 40px;
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .video-video {
+        gap: 40px;
+        font-size: 17px;
+    }
+
+    .video-linkit {
+        font-size: 20px;
+        padding-bottom: 30px;
+    }
+
+    /* Konsertit */
+    .konsertit {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .konsertit-teksti th,
+    .konsertit-teksti td {
+        padding: 10px;
+    }
+
+    .konsertit-teksti th {
+        font-size: 20px;
+    }
+
+    .konsertit-teksti td {
+        font-size: 16px;
+    }
+
+    .konsertit-teksti th:nth-child(1),
+    .konsertit-teksti td:nth-child(1) {
+        width: 12%;
+    }
+
+    .konsertit-teksti th:nth-child(2),
+    .konsertit-teksti td:nth-child(2) {
+        width: 58%;
+    }
+
+    .konsertit-teksti th:nth-child(3),
+    .konsertit-teksti td:nth-child(3) {
+        width: 30%;
+    }
+
+    .konsertit-teksti h2,
+    .konsertit-teksti h3 {
+        font-size: 30px;
+    }
+
+    .konsertit-teksti p {
+        font-size: 18px;
+    }
+
+    /* Yhteystiedot */
+    .yhteystiedot {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .yhteystiedot-info,
+    .yhteystiedot-lomake {
+        padding: 10px 30px 30px;
+    }
+
+}
