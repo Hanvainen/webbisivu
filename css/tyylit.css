@@ -157,7 +157,7 @@ main {
     line-height: 1.8;
     hyphens: auto;
 }
-
+/* Biografian aikajana */
 .aikajana-kortti {
     background-color: #FAF8F3;
     padding: 10px 20px 20px;
@@ -167,10 +167,16 @@ main {
     margin-bottom: 20px;
 }
 
-/* Biografian vuosiluvut */
-.vuosi {
-    font-size: 20px;
+.aikajana-kortti h3 {
+    font-size: 18px;
     color: #C4873B;
+}
+
+.aikajana-kortti p {
+    font-size: 16px;
+    color: #292522;
+    margin-top: 5px;
+    margin-bottom: 0;
 }
 
 /* Gallerian tyylit */
@@ -492,6 +498,13 @@ footer {
     .aikajana-kortti {
         padding: 10px 25px 20px;
     }
+        .aikajana-kortti h3 {
+        font-size: 24px;
+    }
+
+    .aikajana-kortti p {
+        font-size: 17px;
+    }
 
     /* Galleria */
     .galleria-grid {
@@ -625,6 +638,14 @@ footer {
 
     .aikajana-kortti {
         padding: 10px 30px 20px;
+    }
+
+    .aikajana-kortti h3 {
+        font-size: 24px;
+    }
+
+    .aikajana-kortti p {
+        font-size: 17px;
     }
 
     /* Galleria */
