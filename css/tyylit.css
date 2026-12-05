@@ -130,6 +130,15 @@ main {
     margin-bottom: 20px;
 }
 
+.biografia-teksti h2::after {
+    content: "";
+    display: block;
+    width: 125px;
+    height: 2px;
+    background-color: #C4873B;
+    margin-top: 0px;
+}
+
 .biografia-teksti p {
     color: #292522;
     margin-top: 0;
@@ -164,6 +173,23 @@ main {
     gap: 15px;
     max-width: 1000px;
     margin: 0 auto;
+}
+
+.galleria h2 {
+    color: #72263A;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.galleria h2::after {
+    content: "";
+    display: block;
+    width: 110px;
+    height: 2px;
+    background-color: #C4873B;
+    margin-top: 0px;
 }
 
 .galleria-kuva {
@@ -238,7 +264,7 @@ main {
 }
 
 .galleria-video video {
-    height: 100%;
+    height: auto;
     width: 100%;
     object-fit: cover;
     border-radius: 5px;
@@ -339,6 +365,15 @@ main {
     font-size: 30px;
 }
 
+.konsertit-teksti h2::after {
+    content: "";
+    display: block;
+    width: 125px;
+    height: 2px;
+    background-color: #C4873B;
+    margin-top: 0px;
+}
+
 .konsertit-teksti p {
     color: #292522;
     font-size: 18px;
@@ -367,7 +402,7 @@ main {
     font-weight: 500;
     margin-top: 5px;
     padding-bottom: 10px;
-    border-bottom: 1px solid #C4873B;
+    border-bottom: 2px solid #C4873B;
 }
 
 .yhteystiedot-info {
