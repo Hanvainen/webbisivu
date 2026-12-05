@@ -354,18 +354,18 @@ main {
 
 .konsertit-teksti th:nth-child(1),
 .konsertit-teksti td:nth-child(1) {
-    width: 27%;
+    width: 26%;
     white-space: nowrap;
 }
 
 .konsertit-teksti th:nth-child(2),
 .konsertit-teksti td:nth-child(2) {
-    width: 43%;
+    width: 41%;
 }
 
 .konsertit-teksti th:nth-child(3),
 .konsertit-teksti td:nth-child(3) {
-    width: 30%;
+    width: 33%;
 }  
 
 .konsertit-teksti h2, .konsertit-teksti h3 {
