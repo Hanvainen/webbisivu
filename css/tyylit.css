@@ -163,7 +163,7 @@ main {
     padding: 10px 20px 20px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
-    box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
+    box-shadow: 0 5px 18px #29252214;
     margin-bottom: 20px;
 }
 
@@ -176,9 +176,9 @@ main {
 /* Gallerian tyylit */
 .galleria-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    max-width: 1000px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 500px;
     margin: 0 auto;
 }
 
@@ -251,11 +251,8 @@ main {
 }
 
 .galleria-kuva figcaption {
-    position: absolute;
-    bottom: 0;
-    left: 0;
+    position: static;
     width: 100%;
-    box-sizing: border-box;
     padding: 10px;
     background-color: #541b2be6;
     color: #F5F0E6;
@@ -425,7 +422,7 @@ main {
     padding: 10px 20px 25px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
-    box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
+    box-shadow: 0 5px 18px #29252214;
 }
 
 .yhteystiedot-lomake {
@@ -434,7 +431,14 @@ main {
     padding: 10px 20px 25px;
     border-radius: 12px;
     border: 1px solid #E8DFD1;
-    box-shadow: 0 5px 18px rgba(41, 37, 34, 0.08);
+    box-shadow: 0 5px 18px #29252214;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    resize: vertical;
 }
 
 /*Footer-tyylit*/
@@ -493,6 +497,7 @@ footer {
     .galleria-grid {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 15px;
+        max-width: 1000px;
     }
 
     .pieni {
@@ -626,6 +631,7 @@ footer {
     .galleria-grid {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 15px;
+        max-width: 1000px;
     }
 
     .pieni {
@@ -650,6 +656,11 @@ footer {
 
     /* Kuvatekstit */
     .galleria-kuva figcaption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
         padding: 15px;
         font-size: 13px;
         opacity: 0;
