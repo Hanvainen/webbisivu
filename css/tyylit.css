@@ -171,7 +171,8 @@ main {
 
 .aikajana-kortti h3 {
     font-size: 20px;
-    color: #C4873B;
+    color: #b96e11;
+    font-weight: 700;
 }
 
 .aikajana-kortti p {
@@ -302,7 +303,7 @@ main {
     background-color: #72263A;
     color: #F5F0E6;
     font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 300;
+    font-weight: 700;
     font-size: 18px;
     padding: 10px;
     padding-bottom: 25px;
